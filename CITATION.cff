@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Se usar estes dados, cite como abaixo."
+title: "Duração de cupons de desconto no Brasil"
+version: "1.0"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+url: "https://cupomdescontos.com/dados/duracao-cupons"
+authors:
+  - name: "CupomDescontos.com"

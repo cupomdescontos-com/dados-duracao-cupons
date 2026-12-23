@@ -1,0 +1,283 @@
+{
+ "gerado_em": "2026-12-22",
+ "periodo": "2026-10-14/2026-12-22",
+ "total_novos": 856,
+ "total_encerrados": 710,
+ "geral": {
+  "mediana_dias": 3.0,
+  "media_dias": 6.1,
+  "pct_menos_24h": 30
+ },
+ "lojas": [
+  {
+   "slug": "moto-br",
+   "encerrados": 89,
+   "mediana_dias": 0.3,
+   "media_dias": 0.5,
+   "pct_menos_24h": 94,
+   "loja": "Moto BR"
+  },
+  {
+   "slug": "malwee",
+   "encerrados": 39,
+   "mediana_dias": 5.2,
+   "media_dias": 5.9,
+   "pct_menos_24h": 5,
+   "loja": "Malwee"
+  },
+  {
+   "slug": "amakha-paris",
+   "encerrados": 37,
+   "mediana_dias": 2.0,
+   "media_dias": 4.5,
+   "pct_menos_24h": 19,
+   "loja": "Amakha Paris"
+  },
+  {
+   "slug": "lojas-rede",
+   "encerrados": 33,
+   "mediana_dias": 1.2,
+   "media_dias": 1.5,
+   "pct_menos_24h": 30,
+   "loja": "Lojas REDE"
+  },
+  {
+   "slug": "morena-rosa",
+   "encerrados": 24,
+   "mediana_dias": 4.7,
+   "media_dias": 6.4,
+   "pct_menos_24h": 8,
+   "loja": "Morena Rosa"
+  },
+  {
+   "slug": "shopee",
+   "encerrados": 21,
+   "mediana_dias": 0.5,
+   "media_dias": 0.5,
+   "pct_menos_24h": 100,
+   "loja": "Shopee"
+  },
+  {
+   "slug": "gazin",
+   "encerrados": 20,
+   "mediana_dias": 1.4,
+   "media_dias": 2.7,
+   "pct_menos_24h": 30,
+   "loja": "Gazin"
+  },
+  {
+   "slug": "friopecas",
+   "encerrados": 18,
+   "mediana_dias": 3.4,
+   "media_dias": 3.7,
+   "pct_menos_24h": 39,
+   "loja": "Friopeças"
+  },
+  {
+   "slug": "soulier",
+   "encerrados": 17,
+   "mediana_dias": 3.2,
+   "media_dias": 6.4,
+   "pct_menos_24h": 12,
+   "loja": "Soulier"
+  },
+  {
+   "slug": "rovitex",
+   "encerrados": 17,
+   "mediana_dias": 2.5,
+   "media_dias": 3.4,
+   "pct_menos_24h": 12,
+   "loja": "Rovitex"
+  },
+  {
+   "slug": "homedock",
+   "encerrados": 16,
+   "mediana_dias": 15.6,
+   "media_dias": 13.7,
+   "pct_menos_24h": 0,
+   "loja": "Homedock"
+  },
+  {
+   "slug": "up-kids",
+   "encerrados": 16,
+   "mediana_dias": 4.5,
+   "media_dias": 7.1,
+   "pct_menos_24h": 0,
+   "loja": "UP Kids"
+  },
+  {
+   "slug": "brinox",
+   "encerrados": 14,
+   "mediana_dias": 37.4,
+   "media_dias": 29.1,
+   "pct_menos_24h": 29,
+   "loja": "Brinox"
+  },
+  {
+   "slug": "zinco",
+   "encerrados": 14,
+   "mediana_dias": 5.5,
+   "media_dias": 5.8,
+   "pct_menos_24h": 7,
+   "loja": "Zinco"
+  },
+  {
+   "slug": "balaroti",
+   "encerrados": 13,
+   "mediana_dias": 3.2,
+   "media_dias": 4.0,
+   "pct_menos_24h": 23,
+   "loja": "BALAROTI"
+  },
+  {
+   "slug": "maria-valentina",
+   "encerrados": 13,
+   "mediana_dias": 6.0,
+   "media_dias": 5.9,
+   "pct_menos_24h": 8,
+   "loja": "Maria Valentina"
+  },
+  {
+   "slug": "promofarma",
+   "encerrados": 12,
+   "mediana_dias": 3.3,
+   "media_dias": 4.8,
+   "pct_menos_24h": 25,
+   "loja": "PromoFarma"
+  },
+  {
+   "slug": "amoedo",
+   "encerrados": 12,
+   "mediana_dias": 3.6,
+   "media_dias": 5.3,
+   "pct_menos_24h": 25,
+   "loja": "Amoedo"
+  },
+  {
+   "slug": "iodice",
+   "encerrados": 12,
+   "mediana_dias": 5.5,
+   "media_dias": 6.0,
+   "pct_menos_24h": 8,
+   "loja": "Iodice"
+  },
+  {
+   "slug": "china-in-box",
+   "encerrados": 11,
+   "mediana_dias": 6.0,
+   "media_dias": 10.2,
+   "pct_menos_24h": 9,
+   "loja": "China in Box"
+  },
+  {
+   "slug": "bauducco",
+   "encerrados": 9,
+   "mediana_dias": 7.2,
+   "media_dias": 8.5,
+   "pct_menos_24h": 11,
+   "loja": "Bauducco"
+  },
+  {
+   "slug": "camisaria-colombo",
+   "encerrados": 9,
+   "mediana_dias": 4.7,
+   "media_dias": 6.2,
+   "pct_menos_24h": 11,
+   "loja": "Camisaria Colombo"
+  },
+  {
+   "slug": "autoamerica-store",
+   "encerrados": 9,
+   "mediana_dias": 8.0,
+   "media_dias": 8.7,
+   "pct_menos_24h": 0,
+   "loja": "Autoamerica Store"
+  },
+  {
+   "slug": "itatiaia",
+   "encerrados": 9,
+   "mediana_dias": 3.3,
+   "media_dias": 2.5,
+   "pct_menos_24h": 11,
+   "loja": "Itatiaia"
+  },
+  {
+   "slug": "pneu-store",
+   "encerrados": 9,
+   "mediana_dias": 5.5,
+   "media_dias": 7.7,
+   "pct_menos_24h": 0,
+   "loja": "Pneu Store"
+  },
+  {
+   "slug": "buddha-spa",
+   "encerrados": 8,
+   "mediana_dias": 4.1,
+   "media_dias": 8.4,
+   "pct_menos_24h": 38,
+   "loja": "Buddha SPA"
+  },
+  {
+   "slug": "vapza-alimentos",
+   "encerrados": 8,
+   "mediana_dias": 6.3,
+   "media_dias": 7.0,
+   "pct_menos_24h": 25,
+   "loja": "Vapza Alimentos"
+  },
+  {
+   "slug": "pcyes",
+   "encerrados": 8,
+   "mediana_dias": 0.5,
+   "media_dias": 2.9,
+   "pct_menos_24h": 62,
+   "loja": "PCYES"
+  }
+ ],
+ "novos_por_semana": [
+  {
+   "semana_inicio": "2026-10-12",
+   "novos": 34
+  },
+  {
+   "semana_inicio": "2026-10-19",
+   "novos": 62
+  },
+  {
+   "semana_inicio": "2026-10-26",
+   "novos": 43
+  },
+  {
+   "semana_inicio": "2026-11-02",
+   "novos": 109
+  },
+  {
+   "semana_inicio": "2026-11-09",
+   "novos": 85
+  },
+  {
+   "semana_inicio": "2026-11-16",
+   "novos": 56
+  },
+  {
+   "semana_inicio": "2026-11-23",
+   "novos": 183
+  },
+  {
+   "semana_inicio": "2026-11-30",
+   "novos": 102
+  },
+  {
+   "semana_inicio": "2026-12-07",
+   "novos": 96
+  },
+  {
+   "semana_inicio": "2026-12-14",
+   "novos": 53
+  },
+  {
+   "semana_inicio": "2026-12-21",
+   "novos": 33
+  }
+ ]
+}
